@@ -1,5 +1,5 @@
 ## Development Tools
-For development, we are using Laravel, a PHP framework that enables us to work with MySQL relational databases. In order to serve MySQL, you'll need Composer (dependency manager), Xampp (PHP development environment), and MyPhpAdmin (see the database tables)
+For development, we are using [Laravel](https://laravel.com/), a PHP framework that enables us to work with [MySQL](https://www.mysql.com/) relational databases. In order to serve MySQL, you'll need [Composer](https://getcomposer.org/) (dependency manager), [Xampp](https://www.apachefriends.org/es/index.html) (PHP development environment), and [MyPhpAdmin](https://www.phpmyadmin.net/) (see the database tables)
 
 ## Database
 The Database contains three different tables with different attributes: 
