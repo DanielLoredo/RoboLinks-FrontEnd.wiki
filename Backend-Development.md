@@ -19,7 +19,7 @@ The Database contains three different tables with different attributes:
   - tags: @home / candidates / contests / covid / docs / drones / electronics / github / larcOpen / mechanics / presentation / programming / robocup / sideProjects / social / sponsors / vsss / youtube / workshop
 
 ## API
-The API created with Laravel serves as a communication schema between the database and the client through API calls. The API calls include requests to GET | POST | DELETE | UPDATE data in each table. Furthermore, the Links can be retrieved one by one, or all at the same time, applying sorting and filtering in GET requests. The API documentation can be seen in the following: [Postman Documentation](https://documenter.getpostman.com/view/14301069/TzJuBJU8)
+The API created with Laravel serves as a communication schema between the database and the client through API calls. The API calls include requests to GET | POST | DELETE | UPDATE data in each table. The responses are in JSON format. Furthermore, the Links can be retrieved one by one, or all at the same time, applying sorting and filtering in GET requests. The API documentation can be seen in the following: [Postman Documentation](https://documenter.getpostman.com/view/14301069/TzJuBJU8)
 
 ## Endpoints and Routing
 The endpoints that correspond to the requests of each table are the following:
