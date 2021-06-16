@@ -7,6 +7,7 @@ The tools that were used for the development of the page were the following:
 - Cloudinary: Image storage  
 
 # Components 
+The main components of the Page are the Navbar, Dashboard, LinksCards, and LinkForm. The Navbar is used to send a 
 
 # GoogleAuth and Cloudinary
 
